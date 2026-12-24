@@ -85,5 +85,5 @@ flowchart LR
 
 ## AI 使用說明
 
-- **Claude**：協助撰寫與除錯 Python 和 VBA 程式、建立 Arena 模型、操作 Process Analyzer、檢查結果
-- **Microsoft 365 Copilot Agent**：建立課程助教 `WarehouseSim-TA-Copilot`，用來練習 PriorityResource 與實驗設計觀念，部分回答由 Claude 協助
+- **Claude**（輔助工具）：輔助程式撰寫與除錯、Arena 建模、Process Analyzer 操作、結果檢查、簡報與影片製作
+- **Microsoft 365 Copilot Agent**：建立課程助教 `WarehouseSim-TA-Copilot`，用來練習 PriorityResource 與實驗設計觀念，部分回答由 Claude 輔助
